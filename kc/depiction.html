@@ -3,17 +3,64 @@
 <title>Khoảng Cách An Toàn</title>
 <style>body{font-family:-apple-system,system-ui,sans-serif;max-width:640px;margin:0 auto;padding:24px;background:#111;color:#eee;line-height:1.55}
 h1{color:#30D158;margin-bottom:4px}h2{color:#30D158;font-size:1.05em;margin-top:28px;border-bottom:1px solid #333;padding-bottom:6px}
-code{background:#222;padding:2px 7px;border-radius:5px}a{color:#65e69a}</style></head>
+code{background:#222;padding:2px 7px;border-radius:5px}</style><style>
+body{padding:20px;margin:auto;color:#f5f5f7;line-height:1.5}
+h1{font-size:clamp(22px,6.5vw,32px);margin:8px 0}
+section{margin:16px 0;padding:16px;border-radius:16px;background:#202023}
+label{display:flex;justify-content:space-between;align-items:center;font-weight:650;gap:6px;flex-wrap:wrap}
+small{color:#c5c5cc;font-weight:400}
+input,button{box-sizing:border-box;width:100%;font:inherit;font-size:16px;border-radius:10px;min-height:46px;margin-top:12px}
+input{border:1px solid #505057;background:#141416;color:white;text-align:center;user-select:all;-webkit-user-select:all}
+button{border:0;background:#30d158;color:#051f0b;font-weight:650;cursor:pointer}
+button:active{background:#8aefa5}
+[role=status]{color:#bdfbcf;margin:12px 0 0}
+[role=status]:empty{display:none}
+a{display:block;color:#76e79b;text-align:center;padding:14px 0 0;font-size:15px}
+ol{padding-left:22px}
+li+li{margin-top:6px}
+</style></head>
 <body>
 <h1>Khoảng Cách An Toàn</h1>
+<p>Sao chép địa chỉ rồi mở <b>Sileo → Nguồn → +</b>.</p>
+<section>
+<label for="kc">Rootless <small>iphoneos-arm64</small></label>
+<input id="kc" type="text" readonly value="https://zalosuper.net/kc/" spellcheck="false">
+<button type="button" aria-label="Sao chép nguồn Rootless" hidden>Sao chép nguồn</button>
+<p role="status"></p>
+<a href="https://zalosuper.net/kc/pool/main/KhoangCachAnToan_1.4.0_iphoneos-arm64.deb">Tải trực tiếp .deb 1.4.0 · Rootless</a>
+</section>
+<ol>
+<li>Chọn <b>Thêm nguồn</b> khi Sileo nhận ra địa chỉ. Nếu ô nhập đã có sẵn <b>https://</b>, chọn toàn bộ rồi dán đè.</li>
+<li>Mở nguồn vừa thêm, tìm <b>Khoang Cach An Toan</b> rồi chọn <b>Cài đặt</b>.</li>
+</ol>
+<p><small>Để cài bằng tệp .deb, tải tệp ở trên rồi chọn <b>Chia sẻ → Sileo</b>.</small></p>
+<script>
+for (const section of document.querySelectorAll('section')) {
+  const input = section.querySelector('input');
+  const button = section.querySelector('button');
+  const status = section.querySelector('[role=status]');
+  function selectURL() {
+    input.focus();
+    input.select();
+    input.setSelectionRange(0, input.value.length);
+  }
+  input.addEventListener('click', selectURL);
+  button.addEventListener('click', async () => {
+    for (const message of document.querySelectorAll('[role=status]')) message.textContent = '';
+    try {
+      await navigator.clipboard.writeText(input.value);
+      status.textContent = 'Đã sao chép. Mở Sileo → Nguồn → + rồi chọn Thêm nguồn.';
+    } catch {
+      selectURL();
+      status.textContent = 'Chạm giữ địa chỉ ở trên, chọn Sao chép rồi mở Sileo → Nguồn → +.';
+    }
+  });
+  button.hidden = false;
+}
+</script>
+<h2>Về ứng dụng</h2>
 <p>Đo khoảng cách tới xe phía trước bằng camera sau, đối chiếu Thông tư 38/2024/TT-BGTVT (35 / 55 / 70 / 100 m theo tốc độ).</p>
 <p>1.4.0 · Giao diện tối giản, kiểm tra chất lượng ảnh, bám xe hai bước, YOLOX-Nano tuỳ chọn. Chưa kiểm chứng độ chính xác ngoài đường.</p>
-<h2>Cài đặt</h2>
-<p>Chọn đúng loại jailbreak. Trong Sileo, tìm <b>Khoang Cach An Toan</b>.</p>
-<h3>Rootless · iphoneos-arm64</h3>
-<p><code>https://zalosuper.net/kc/</code></p>
-<p><a href="sileo://source/https://zalosuper.net/kc/">Thêm nguồn vào Sileo</a> · <a href="https://zalosuper.net/kc/pool/main/KhoangCachAnToan_1.4.0_iphoneos-arm64.deb">Tải trực tiếp .deb 1.4.0</a></p>
-<p>Nếu danh sách trống, tải tệp .deb ở trên rồi chọn Chia sẻ → Sileo.</p>
 <h2>Yêu cầu</h2><ul><li>iOS 15 – 16, jailbreak rootless (Dopamine 2) hoặc RootHide</li><li>Giá đỡ điện thoại trên kính lái, bật GPS</li></ul>
 <p><small>Ứng dụng chỉ hỗ trợ ước lượng, không phải bằng chứng pháp lý.</small></p>
 </body></html>
