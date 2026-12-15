@@ -1,0 +1,14 @@
+Origin: Khoang Cach An Toan
+Label: Khoang Cach An Toan
+Suite: stable
+Version: 1.4.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: Do khoang cach xe phia truoc bang camera, doi chieu Thong tu 38/2024
+MD5Sum:
+ f8df9a48af564c53ae15da632c31c3cc             1648 Packages
+ 34f3450e9ebd825f75294619390d10d7              632 Packages.gz
+SHA256:
+ 59da11021f5ba85951820aef3b28d8578803f2a4839777da9fd49f90f29a498f             1648 Packages
+ 4a76b935993a1c2e428565656f8d100bc02c16461748116f0fa5adfa19af66f7              632 Packages.gz
