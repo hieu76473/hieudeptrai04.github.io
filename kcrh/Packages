@@ -1,0 +1,19 @@
+Package: com.khoangcachantoan.app
+Name: Khoang Cach An Toan
+Version: 1.4.0
+Architecture: iphoneos-arm64e
+Description: Do khoang cach toi xe phia truoc bang camera, doi chieu Thong tu 38/2024 (35/55/70/100 m). Chi ho tro lai xe, khong phai bang chung phap ly.
+Maintainer: Hieudeptrai04
+Author: Hieudeptrai04
+Section: Utilities
+Depends: firmware (>= 15.0)
+Icon: https://zalosuper.net/kcrh/icon.png
+SileoDepiction: https://zalosuper.net/kcrh/depiction.json
+Depiction: https://zalosuper.net/kcrh/depiction.html
+Filename: pool/main/KhoangCachAnToan_1.4.0_iphoneos-arm64e.deb
+Size: 11828184
+MD5sum: 64f788f2569a3d3a389323a381fc29b6
+SHA1: 147ebfff0d405ce63b46f023fa186351e2f441db
+SHA256: 98165cb067684663a3549bf20c5805718961db36327eb4354db2e3c6d0bd4efc
+Installed-Size: 13333
+

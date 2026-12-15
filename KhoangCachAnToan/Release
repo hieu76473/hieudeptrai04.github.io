@@ -7,8 +7,16 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Do khoang cach xe phia truoc bang camera, doi chieu Thong tu 38/2024
 MD5Sum:
- f8df9a48af564c53ae15da632c31c3cc             1648 Packages
- 34f3450e9ebd825f75294619390d10d7              632 Packages.gz
+ fe4ea42a5116f6e7d6f57e5ce7d08c77 1608 Packages
+ 0f5bf94c0d65ab30290957710859b31f 611 Packages.gz
+ af509936862e8e82689f94164d44f555 763 Packages.bz2
+ 83c59d1890b81a36644d097b2af0a003 700 Packages.xz
+ da131e06cc1276e89d2312fc7253cd53 659 Packages.lzma
+ e43a15e7878a227c44716da8b5d0cb48 609 Packages.zst
 SHA256:
- 59da11021f5ba85951820aef3b28d8578803f2a4839777da9fd49f90f29a498f             1648 Packages
- 4a76b935993a1c2e428565656f8d100bc02c16461748116f0fa5adfa19af66f7              632 Packages.gz
+ f963018b8ad85d3ee38bd01ff35561f47750dee346f45d97d40052398664b21f 1608 Packages
+ 23d7493a8b984fa1ab191a36c2b5ba372b7c838479a404e98b8c924dbe02f39a 611 Packages.gz
+ dc248feaacf1d2e017796b667aee83122ba9b11feda709de1fd2aa7a1b37a1f7 763 Packages.bz2
+ 6f690a28cd40bc4c6ceada6a9773c32a002970a07a9a6fc33af99c9c543b4bcd 700 Packages.xz
+ 7aea8bfdc522881134ba8feafce1b04a60abc3ef3e1fe68bb717b6ac7bf40219 659 Packages.lzma
+ 2d4f2540c794c30743dcd9815ed201a34f25f8938f47c137f3d4beffc1bba9ca 609 Packages.zst

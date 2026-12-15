@@ -1,0 +1,22 @@
+Origin: Khoang Cach An Toan (RootHide)
+Label: Khoang Cach An Toan (RootHide)
+Suite: stable
+Version: 1.4.0
+Codename: ios
+Architectures: iphoneos-arm64e
+Components: main
+Description: Do khoang cach xe phia truoc bang camera, doi chieu Thong tu 38/2024
+MD5Sum:
+ a18496aa46aa22a4ad05cf7d9e916085 769 Packages
+ de9764dfa0dbeb6cdf55eac8f7c1f56a 490 Packages.gz
+ 1e7ad1c6a63a67ee203595afcbe3d5c3 552 Packages.bz2
+ 6ab178239a7adfa1478093170d12d07a 580 Packages.xz
+ af7f7f5cc3dd91b6b2f17b8521c065e5 536 Packages.lzma
+ 83e1788e1fc8602d8303c321a33055bb 497 Packages.zst
+SHA256:
+ c568b98a7840f8b5fba2bf84274abc9e63498145c18fe45afc2acbd1662f1faa 769 Packages
+ ca26c37bdbcd5e5ccf62fe34a78de2587b537199c528b68939a851b3ebfd5a4f 490 Packages.gz
+ 4161770f70640136861cc7b563db34a1b7edfe14774cb783442525812c6233fb 552 Packages.bz2
+ 7559a89194cd91abab7a5fa14c7f4d674c801bff8fec8db7d51ff925403ee113 580 Packages.xz
+ 4d20d9199946df28d12862f9544ed38033b297bc56ab9c761e13b0c85fcc18f3 536 Packages.lzma
+ b95cf937171ce5965f6cb7c511ebac073804e9ccf217c9a0ec237d101a976f45 497 Packages.zst

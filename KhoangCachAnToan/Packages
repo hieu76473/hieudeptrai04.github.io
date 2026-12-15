@@ -10,12 +10,12 @@ Depends: firmware (>= 15.0)
 Icon: https://zalosuper.net/KhoangCachAnToan/icon.png
 SileoDepiction: https://zalosuper.net/KhoangCachAnToan/depiction.json
 Depiction: https://zalosuper.net/KhoangCachAnToan/depiction.html
-Tag: purpose::uikit, compatible::dopamine
 Filename: pool/main/KhoangCachAnToan_1.4.0_iphoneos-arm64.deb
 Size: 11837624
 MD5sum: beeba2a7ec95d13490e0c086d5052862
 SHA1: c6f437c6dd1daffc5041d7868596837504f5abeb
 SHA256: 561860eb3aff48815030c00d5fb31558d09545a0ad0703d252e6de6aefeefd84
+Installed-Size: 13335
 
 Package: com.khoangcachantoan.app
 Name: Khoang Cach An Toan
@@ -29,10 +29,10 @@ Depends: firmware (>= 15.0)
 Icon: https://zalosuper.net/KhoangCachAnToan/icon.png
 SileoDepiction: https://zalosuper.net/KhoangCachAnToan/depiction.json
 Depiction: https://zalosuper.net/KhoangCachAnToan/depiction.html
-Tag: purpose::uikit, compatible::roothide
 Filename: pool/main/KhoangCachAnToan_1.4.0_iphoneos-arm64e.deb
 Size: 11828184
 MD5sum: 64f788f2569a3d3a389323a381fc29b6
 SHA1: 147ebfff0d405ce63b46f023fa186351e2f441db
 SHA256: 98165cb067684663a3549bf20c5805718961db36327eb4354db2e3c6d0bd4efc
+Installed-Size: 13333
 
