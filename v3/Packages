@@ -1,27 +1,5 @@
 Package: com.changeinfoios.v3
 Name: HIOS Faker v3
-Version: 1:0.5.22-test
-Architecture: iphoneos-arm64
-Description: ChangeInfoIos v3 — focused device-spoof for popular iOS apps. MobileGestalt + CoreTelephony hooks are injected into the selected target apps (incl. Zalo) via the MobileSubstrate filters, plus CoreTelephony daemons (CommCenter). Host app manages per-app spoof + data reset.
-Maintainer: ChangeInfoIos
-Author: ChangeInfoIos
-Section: Tweaks
-Depends: ellekit | mobilesubstrate, firmware (>= 15.0)
-Replaces: com.changeinfoios.tweak, com.changeinfoios.app, com.changeinfoios, com.changeinfoios.bundle, com.changeinfoios.safari, com.changeinfoios.location, com.changeinfoios.zalo
-Conflicts: com.changeinfoios.tweak, com.changeinfoios.bundle
-Provides: com.changeinfoios.tweak
-Icon: https://zalosuper.net/v3/icon.png
-SileoDepiction: https://zalosuper.net/v3/depiction.json
-Depiction: https://zalosuper.net/v3/depiction.html
-Tag: purpose::extension, compatible::dopamine
-Filename: pool/main/ChangeInfoIos-v3_1%3a0.5.22-test_iphoneos-arm64.deb
-Size: 470988
-MD5sum: c3ffee4cc831d8cc35488f405c6aeae9
-SHA1: 5e0ef5a0c6dee458e47189e5eb49ddf0657eb32c
-SHA256: dbb619f1cf01634823be28bdd93fa905a83c2743327f7cf9efa8122b8cb34236
-
-Package: com.changeinfoios.v3
-Name: HIOS Faker v3
 Version: 1:0.5.17-test
 Architecture: iphoneos-arm64
 Description: ChangeInfoIos v3 — focused device-spoof for popular iOS apps. MobileGestalt + CoreTelephony hooks are injected into the selected target apps (incl. Zalo) via the MobileSubstrate filters, plus CoreTelephony daemons (CommCenter). Host app manages per-app spoof + data reset.
@@ -41,3 +19,25 @@ Size: 471280
 MD5sum: 9646241a08d1937ede1945b2680d679a
 SHA1: afac838dc8d8e7197e5dd6c7c6db7b6bd973035d
 SHA256: f89030542bf1d78f6861aa458d25ebc3ef67e9d3bb53e754647f2353f3f72761
+
+Package: com.changeinfoios.v3
+Name: HIOS Faker v3
+Version: 1:0.5.22-test
+Architecture: iphoneos-arm64
+Description: ChangeInfoIos v3 — focused device-spoof for popular iOS apps. MobileGestalt + CoreTelephony hooks are injected into the selected target apps (incl. Zalo) via the MobileSubstrate filters, plus CoreTelephony daemons (CommCenter). Host app manages per-app spoof + data reset.
+Maintainer: ChangeInfoIos
+Author: ChangeInfoIos
+Section: Tweaks
+Depends: ellekit | mobilesubstrate, firmware (>= 15.0)
+Replaces: com.changeinfoios.tweak, com.changeinfoios.app, com.changeinfoios, com.changeinfoios.bundle, com.changeinfoios.safari, com.changeinfoios.location, com.changeinfoios.zalo
+Conflicts: com.changeinfoios.tweak, com.changeinfoios.bundle
+Provides: com.changeinfoios.tweak
+Icon: https://zalosuper.net/v3/icon.png
+SileoDepiction: https://zalosuper.net/v3/depiction.json
+Depiction: https://zalosuper.net/v3/depiction.html
+Tag: purpose::extension, compatible::dopamine
+Filename: pool/main/ChangeInfoIos-v3_1-0.5.22-test_iphoneos-arm64.deb
+Size: 470988
+MD5sum: c3ffee4cc831d8cc35488f405c6aeae9
+SHA1: 5e0ef5a0c6dee458e47189e5eb49ddf0657eb32c
+SHA256: dbb619f1cf01634823be28bdd93fa905a83c2743327f7cf9efa8122b8cb34236
