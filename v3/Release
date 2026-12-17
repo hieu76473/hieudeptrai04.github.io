@@ -1,11 +1,11 @@
 Origin: HIOS Faker
 Label: HIOS Faker v3
 Suite: stable
-Version: 1:0.5.18-test
+Version: 1:0.5.19-test
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: HIOS Faker v3 - tien ich ca nhan hoa va quyen rieng tu. Telegram @houselis
 SHA256:
- 92fb40ec8d6aaefc1771600fb8eba112c8fe879053bb11b89521adc414662d2e 6084 Packages
- 80c94c753ce9af743c367aee3e35d2de854d10f36336b48802a0be40915498c3 1371 Packages.gz
+ a62d6fdfa4d54f36ab4f9498947ff3a72e2f1b059064dc82a9cd2b5d819f8ab3 7308 Packages
+ 4c6aef8cdd4bbb194a8bcc30e04606265365137342f2f4cb2c52fdc86653df8d 1485 Packages.gz
