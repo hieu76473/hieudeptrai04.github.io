@@ -22,7 +22,7 @@ SHA256: f89030542bf1d78f6861aa458d25ebc3ef67e9d3bb53e754647f2353f3f72761
 
 Package: com.changeinfoios.v3
 Name: HIOS Faker v3
-Version: 1:0.5.22-test
+Version: 1:0.5.24-test
 Architecture: iphoneos-arm64
 Description: ChangeInfoIos v3 — focused device-spoof for popular iOS apps. MobileGestalt + CoreTelephony hooks are injected into the selected target apps (incl. Zalo) via the MobileSubstrate filters, plus CoreTelephony daemons (CommCenter). Host app manages per-app spoof + data reset.
 Maintainer: ChangeInfoIos
@@ -36,30 +36,8 @@ Icon: https://zalosuper.net/v3/icon.png
 SileoDepiction: https://zalosuper.net/v3/depiction.json
 Depiction: https://zalosuper.net/v3/depiction.html
 Tag: purpose::extension, compatible::dopamine
-Filename: pool/main/ChangeInfoIos-v3_1-0.5.22-test_iphoneos-arm64.deb
-Size: 471380
-MD5sum: f5d59bd77cc4389c0b5933c54a756067
-SHA1: 3029152a5174e51b091a0e5a098761ed5017e1e0
-SHA256: 309b1759d5c72d0daf1ff37f435f764ffeb0e1581205cfe6944edd84b65931f9
-
-Package: com.changeinfoios.v3
-Name: HIOS Faker v3
-Version: 1:0.5.23-test
-Architecture: iphoneos-arm64
-Description: ChangeInfoIos v3 — focused device-spoof for popular iOS apps. MobileGestalt + CoreTelephony hooks are injected into the selected target apps (incl. Zalo) via the MobileSubstrate filters, plus CoreTelephony daemons (CommCenter). Host app manages per-app spoof + data reset.
-Maintainer: ChangeInfoIos
-Author: ChangeInfoIos
-Section: Tweaks
-Depends: ellekit | mobilesubstrate, firmware (>= 15.0)
-Replaces: com.changeinfoios.tweak, com.changeinfoios.app, com.changeinfoios, com.changeinfoios.bundle, com.changeinfoios.safari, com.changeinfoios.location, com.changeinfoios.zalo
-Conflicts: com.changeinfoios.tweak, com.changeinfoios.bundle
-Provides: com.changeinfoios.tweak
-Icon: https://zalosuper.net/v3/icon.png
-SileoDepiction: https://zalosuper.net/v3/depiction.json
-Depiction: https://zalosuper.net/v3/depiction.html
-Tag: purpose::extension, compatible::dopamine
-Filename: pool/main/ChangeInfoIos-v3_1-0.5.23-test_iphoneos-arm64.deb
-Size: 471640
-MD5sum: 6b3c41ca12a1c638804c8d2d798be8f7
-SHA1: 1f56dcc0cd91b611e5095394243cebc7d901df07
-SHA256: deb16648b7cd11d243fc4b3daaaa8403fe84e8986f0bc39bc59c9b49a20a0e96
+Filename: pool/main/ChangeInfoIos-v3_1-0.5.24-test_iphoneos-arm64.deb
+Size: 470104
+MD5sum: d5d023d3ab73f8e07425ce06364bd061
+SHA1: 3aa17c1dfde606dfd9bc327e211eda64a5e8114e
+SHA256: 165fb233cc02dbce32f3cc2f89d0a6de5c7b66703448cc0762f7cc822a0e3d07
