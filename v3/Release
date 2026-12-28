@@ -7,5 +7,5 @@ Architectures: iphoneos-arm64
 Components: main
 Description: HIOS Faker v3 - tien ich ca nhan hoa va quyen rieng tu. Telegram @houselis
 SHA256:
- d5530a56550f3300d0bdd9997d05507a5577e178e3a9cdd84c1df607ae426fbe 7331 Packages
- d92a83193e79d25d5d599769665030d2f53b40deb720f023313cd0b78ed6c2c0 1263 Packages.gz
+ b62d60173a0121fc02bd6f6ad1dc4c722aad4a1b49b7125d3c077cc6f9736883 1221 Packages
+ b89bae079101218e7396470bdf692a7d923391e68b72d537aeb5484a64ea5137 668 Packages.gz
