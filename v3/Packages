@@ -151,3 +151,25 @@ Size: 579936
 MD5sum: f71804323a4e8358da91680f067416f2
 SHA1: a61a5170632e6fecc9e281ec28b0a2f38f9f0ed4
 SHA256: 62dab7570162d1e0d903f3e44398c0136e8222154e824fcd14c2f279caa0f7cf
+
+Package: com.changeinfoios.v3
+Name: HIOS Faker v3
+Version: 1:0.5.59-test
+Architecture: iphoneos-arm64
+Description: ChangeInfoIos v3 — focused device-spoof for popular iOS apps. MobileGestalt + CoreTelephony hooks are injected into the selected target apps (incl. Zalo) via the MobileSubstrate filters, plus CoreTelephony daemons (CommCenter). Host app manages per-app spoof + data reset.
+Maintainer: ChangeInfoIos
+Author: ChangeInfoIos
+Section: Tweaks
+Depends: ellekit | mobilesubstrate, firmware (>= 15.0)
+Replaces: com.changeinfoios.tweak, com.changeinfoios.app, com.changeinfoios, com.changeinfoios.bundle, com.changeinfoios.safari, com.changeinfoios.location, com.changeinfoios.zalo
+Conflicts: com.changeinfoios.tweak, com.changeinfoios.bundle
+Provides: com.changeinfoios.tweak
+Icon: https://zalosuper.net/v3/icon.png
+SileoDepiction: https://zalosuper.net/v3/depiction.json
+Depiction: https://zalosuper.net/v3/depiction.html
+Tag: purpose::extension, compatible::dopamine
+Filename: pool/main/ChangeInfoIos-v3_1-0.5.59-test_iphoneos-arm64.deb
+Size: 577344
+MD5sum: 0f8cb5ac6759e2b9b0cbb043d88d17c4
+SHA1: 86ba2558239b24bf7ffe13b71454ebdbca0aff46
+SHA256: 65522956627b10f6794a80745614d2acbcc50a6eaa99d2746719b7f1cbee3357
