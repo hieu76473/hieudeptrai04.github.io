@@ -158,7 +158,7 @@ jobs:
           set -euo pipefail
           git config user.email "actions@github.com"
           git config user.name  "GitHub Actions"
-          git add -A v3 restore viber roothide
+          git add -A v3 user restore viber roothide
           if git diff --cached --quiet; then
             echo "Index already matches the pool â€” nothing to commit."
           else
