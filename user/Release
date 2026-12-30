@@ -1,11 +1,11 @@
 Origin: HIOS Faker
 Label: HIOS Faker User
 Suite: stable
-Version: 1:0.5.67-user
+Version: 1:0.5.68-user
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: HIOS Faker User - phien ban dieu khien tu panel. Telegram minhvictor
 SHA256:
- dabdc6d9868d5c6baa4a63daad7eedf7c7801a1f0fd82bf4d733f58e5647bbbb 1236 Packages
- eef9e9abd2edda7c38b46cba2b6a81119b85872523cd3250060cdac5c742d21b 667 Packages.gz
+ 2c65a97967a91730ec9a0b870114e1db1993bd4d1b296b1fdd60d4154a1bdc3b 2473 Packages
+ fb14169c627bd22a7c5eca527d2a8cc9b08a2e334c9c74b327afa52b48af73b7 798 Packages.gz
