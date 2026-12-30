@@ -1,10 +1,10 @@
-name: Update APT Repo
+﻿name: Update APT Repo
 
 # Rebuilds each Sileo source's index FROM THE .deb FILES ALREADY IN ITS POOL.
 #
 # The previous version pulled releases out of the private Hieudeptrai04/HIOS-Faker
 # repo. That could never work: no SRC_TOKEN secret is configured, so it fell back
-# to this repo's GITHUB_TOKEN, which has no access to a different private repo —
+# to this repo's GITHUB_TOKEN, which has no access to a different private repo â€”
 # the API returned an error object, jq choked on it and the run died. Every push
 # had been failing for weeks.
 #
@@ -15,12 +15,12 @@ name: Update APT Repo
 #
 # So the release-mirroring is gone. Publishing is done by pushing the .deb into
 # pool/main; this job's only job is to make the index describe exactly what is
-# in the pool. That is worth having on its own — a hand-written Packages once
+# in the pool. That is worth having on its own â€” a hand-written Packages once
 # shipped a Filename that did not match the uploaded .deb, which is precisely
 # the class of bug this catches.
 #
 # Two rules keep it safe:
-#   * Shared metadata (Package/Name/Author/Description/Icon/Depiction/…) is
+#   * Shared metadata (Package/Name/Author/Description/Icon/Depiction/â€¦) is
 #     INHERITED from the first stanza of the existing Packages file, never
 #     hardcoded here. This file therefore cannot make v3 and restore drift apart
 #     or undo a contact change.
@@ -45,7 +45,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          for D in v3 restore viber roothide; do
+          for D in v3 user restore viber roothide; do
             echo "=== $D ==="
             if [ ! -d "$D/pool/main" ]; then echo "  skip: no pool"; continue; fi
             if ! ls "$D"/pool/main/*.deb >/dev/null 2>&1; then echo "  skip: no .deb in pool"; continue; fi
@@ -55,7 +55,7 @@ jobs:
             # source and are NOT carried in any .deb control, so inherit them from
             # the first existing stanza. Everything that identifies a package
             # (Package/Name/Version/Architecture/Section/Author/Maintainer/Depends/
-            # Description) is read PER-DEB from its own control — so one source can
+            # Description) is read PER-DEB from its own control â€” so one source can
             # hold more than one package (e.g. com.changeinfoios.v3 AND
             # com.hiosrestore) without the second inheriting the first's identity.
             FIRST=$(sed -n '1,/^$/p' "$D/Packages")
@@ -85,13 +85,13 @@ jobs:
               case "$D:$VER" in
                 "v3:4.3.34")
                   CTRL_OUT=$(printf '%s\n' "$CTRL_OUT" | sed \
-                    -e 's|^Name: .*|Name: HIOS Faker v3 — 4.3.34 (bản ổn định T8/2026)|' \
-                    -e 's|^Description: .*|Description: Bản 4.3.34 build 24/08/2026 — rootless Dopamine stable cũ. KHÔNG có vcam anti-detect, KHÔNG có Phase 1+2+3 trust signals. Dành cho fallback nếu beta mới lỗi. Sau bản này nhảy thẳng sang 1:0.5.5-beta (31/10/2026).|')
+                    -e 's|^Name: .*|Name: HIOS Faker v3 â€” 4.3.34 (báº£n á»•n Ä‘á»‹nh T8/2026)|' \
+                    -e 's|^Description: .*|Description: Báº£n 4.3.34 build 24/08/2026 â€” rootless Dopamine stable cÅ©. KHÃ”NG cÃ³ vcam anti-detect, KHÃ”NG cÃ³ Phase 1+2+3 trust signals. DÃ nh cho fallback náº¿u beta má»›i lá»—i. Sau báº£n nÃ y nháº£y tháº³ng sang 1:0.5.5-beta (31/10/2026).|')
                   ;;
                 "v3:1:0.5.9-beta")
                   CTRL_OUT=$(printf '%s\n' "$CTRL_OUT" | sed \
-                    -e 's|^Name: .*|Name: HIOS Faker v3 — Anti Ban 3h v2 (DeviceCheck/AppAttest)|' \
-                    -e 's|^Description: .*|Description: FIX BAN 3H ZALO v2 (16/11/2026) — Block DeviceCheck + App Attest (iOS-only framework Android không có, giải thích tại sao Android reg live mà iOS ban). Hook DCDevice.supported=NO + DCAppAttestService isSupported=NO + attestKey/generateAssertion block. Giữ 8 fix của 0.5.8-beta (MAC Apple OUI, Serial 12 ch, MLB C0, EthernetAddress nil, BasebandChipId fixed, timeline clamp, ApNonce per-boot, Keychain UDID-fallback) + Phase 1+2+3 trust signals + vcam anti-detect. CÀI BẢN NÀY.|')
+                    -e 's|^Name: .*|Name: HIOS Faker v3 â€” Anti Ban 3h v2 (DeviceCheck/AppAttest)|' \
+                    -e 's|^Description: .*|Description: FIX BAN 3H ZALO v2 (16/11/2026) â€” Block DeviceCheck + App Attest (iOS-only framework Android khÃ´ng cÃ³, giáº£i thÃ­ch táº¡i sao Android reg live mÃ  iOS ban). Hook DCDevice.supported=NO + DCAppAttestService isSupported=NO + attestKey/generateAssertion block. Giá»¯ 8 fix cá»§a 0.5.8-beta (MAC Apple OUI, Serial 12 ch, MLB C0, EthernetAddress nil, BasebandChipId fixed, timeline clamp, ApNonce per-boot, Keychain UDID-fallback) + Phase 1+2+3 trust signals + vcam anti-detect. CÃ€I Báº¢N NÃ€Y.|')
                   ;;
               esac
               printf '%s\n' "$CTRL_OUT" >> "$D/Packages.new"
@@ -133,7 +133,7 @@ jobs:
               echo "  Release Version -> $NEWEST"
 
               # Rebuild Release hashes so Sileo's "Hash for Packages.gz is invalid"
-              # cannot happen again. apt-ftparchive isn't on the runner — emit
+              # cannot happen again. apt-ftparchive isn't on the runner â€” emit
               # the three sections by hand against the Packages / Packages.gz
               # we just wrote.
               SP=$(stat -c%s "$D/Packages");    MP=$(md5sum "$D/Packages"    | cut -d' ' -f1); P1=$(sha1sum "$D/Packages"    | cut -d' ' -f1); P2=$(sha256sum "$D/Packages"    | cut -d' ' -f1)
@@ -160,7 +160,7 @@ jobs:
           git config user.name  "GitHub Actions"
           git add -A v3 restore viber roothide
           if git diff --cached --quiet; then
-            echo "Index already matches the pool — nothing to commit."
+            echo "Index already matches the pool â€” nothing to commit."
           else
             git commit -m "repo: rebuild Packages/Release from pool"
             git push
