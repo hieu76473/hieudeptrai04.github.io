@@ -1,4 +1,4 @@
-﻿name: Update APT Repo
+name: Update APT Repo
 
 # Rebuilds each Sileo source's index FROM THE .deb FILES ALREADY IN ITS POOL.
 #
