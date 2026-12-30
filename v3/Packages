@@ -59,7 +59,7 @@ SileoDepiction: https://zalosuper.net/v3/depiction.json
 Depiction: https://zalosuper.net/v3/depiction.html
 Tag: purpose::extension, compatible::dopamine
 Filename: pool/main/ChangeInfoIos-v3_1-0.5.65-test_iphoneos-arm64.deb
-Size: 586924
-MD5sum: d4b06b82462bbdb5e010c08f6ef51865
-SHA1: 2a92b8f7b4025be94b7bd76b54f9560d7e2dfac9
-SHA256: c95a39ada5b15782a9b2581011bfb33483010219b67b7b78d4bfc040a4367a18
+Size: 585564
+MD5sum: 5762dcddf2450db631c2e8550a57cca9
+SHA1: 2feafe18eeb97531766a9a2411943889fb9b3526
+SHA256: 147d8ff0f6dca54f1fb21951b4e4d5591558852626b163f1b7d6c89d28a0cc8b
