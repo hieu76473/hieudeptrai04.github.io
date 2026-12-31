@@ -94,8 +94,15 @@ jobs:
                     -e 's|^Description: .*|Description: FIX BAN 3H ZALO v2 (16/11/2026) â€” Block DeviceCheck + App Attest (iOS-only framework Android khÃ´ng cÃ³, giáº£i thÃ­ch táº¡i sao Android reg live mÃ  iOS ban). Hook DCDevice.supported=NO + DCAppAttestService isSupported=NO + attestKey/generateAssertion block. Giá»¯ 8 fix cá»§a 0.5.8-beta (MAC Apple OUI, Serial 12 ch, MLB C0, EthernetAddress nil, BasebandChipId fixed, timeline clamp, ApNonce per-boot, Keychain UDID-fallback) + Phase 1+2+3 trust signals + vcam anti-detect. CÃ€I Báº¢N NÃ€Y.|')
                   ;;
               esac
+              PRESENT_DEB="$PRESENT"
+              if [ "$PKG" = "com.changeinfoios.dophin" ]; then
+                PRESENT_DEB=$(printf '%s\n' "$PRESENT_DEB" | sed \
+                  -e 's|^Icon: .*|Icon: https://zalosuper.net/v3/dophin-icon.png|' \
+                  -e 's|^SileoDepiction: .*|SileoDepiction: https://zalosuper.net/v3/dophin-depiction.json|' \
+                  -e 's|^Depiction: .*|Depiction: https://zalosuper.net/v3/dophin-depiction.html|')
+              fi
               printf '%s\n' "$CTRL_OUT" >> "$D/Packages.new"
-              if [ -n "$PRESENT" ]; then printf '%s\n' "$PRESENT" >> "$D/Packages.new"; fi
+              if [ -n "$PRESENT_DEB" ]; then printf '%s\n' "$PRESENT_DEB" >> "$D/Packages.new"; fi
               printf 'Filename: pool/main/%s\n' "$BN"                             >> "$D/Packages.new"
               printf 'Size: %s\n'             "$(stat -c%s "$DEB")"               >> "$D/Packages.new"
               printf 'MD5sum: %s\n'           "$(md5sum   "$DEB" | cut -d' ' -f1)" >> "$D/Packages.new"
