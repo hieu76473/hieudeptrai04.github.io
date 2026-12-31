@@ -7,5 +7,5 @@ Architectures: iphoneos-arm64
 Components: main
 Description: HIOS Faker User - phien ban dieu khien tu panel. Telegram minhvictor
 SHA256:
- a52ce35b022fd071f56f7502c3a90340196c094666a453f806b48431d231e0fc 2473 Packages
- 9e317fe3e9dc8dbe07f5f1658313352c2594db4e70befeffac7ae8eca603f82f 803 Packages.gz
+ 372648258da6b7a9346d885cd07018dc599e9d8f1fbc365739de97935ba05515 1236 Packages
+ e64d520e6a144036a8a0b04a26753560d057b57f9924e49e5a08a8cd556fd052 671 Packages.gz
