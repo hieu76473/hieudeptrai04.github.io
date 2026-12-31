@@ -63,3 +63,25 @@ Size: 594144
 MD5sum: 3b77ad9f0c515be67ce68d576f798d50
 SHA1: 6efb2b8c29c5c30a49c5a98a361f9db6e9311aa8
 SHA256: 785946c1e0734748236d39b916a9dcc36b822b461bbd1f372c5669071345e836
+
+Package: com.changeinfoios.dophin
+Name: Dophin Fake
+Version: 1:0.8-vip
+Architecture: iphoneos-arm64
+Description: Dophin Fake VIP — focused device-spoof for popular iOS apps with Dophin Fake host app.
+Maintainer: Dophin Fake
+Author: Dophin Fake
+Section: Tweaks
+Depends: ellekit | mobilesubstrate, firmware (>= 15.0)
+Replaces: com.changeinfoios.v3, com.changeinfoios.v3.user, com.changeinfoios.tweak, com.changeinfoios.app, com.changeinfoios, com.changeinfoios.bundle
+Conflicts: com.changeinfoios.v3, com.changeinfoios.v3.user, com.changeinfoios.tweak, com.changeinfoios.bundle
+Provides: com.changeinfoios.tweak
+Icon: https://zalosuper.net/v3/icon.png
+SileoDepiction: https://zalosuper.net/v3/depiction.json
+Depiction: https://zalosuper.net/v3/depiction.html
+Tag: purpose::extension, compatible::dopamine
+Filename: pool/main/DophinFake_1-0.8-vip_iphoneos-arm64.deb
+Size: 682696
+MD5sum: 276379bf0985b245af2ba97e24bfa969
+SHA1: 6b052c49d7cb8e50bc592c9f2a9c21d766938aa5
+SHA256: 4d7e39f26e0e9911330a79422bb7ea63fedd839c31e070039b3088f818fc6016
