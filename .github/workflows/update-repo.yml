@@ -97,9 +97,7 @@ jobs:
               PRESENT_DEB="$PRESENT"
               if [ "$PKG" = "com.changeinfoios.dophin" ]; then
                 PRESENT_DEB=$(printf '%s\n' "$PRESENT_DEB" | sed \
-                  -e 's|^Icon: .*|Icon: https://zalosuper.net/v3/dophin-icon.png|' \
-                  -e 's|^SileoDepiction: .*|SileoDepiction: https://zalosuper.net/v3/dophin-depiction.json|' \
-                  -e 's|^Depiction: .*|Depiction: https://zalosuper.net/v3/dophin-depiction.html|')
+                  -e 's|^Icon: .*|Icon: https://zalosuper.net/v3/dophin-icon.png|')
               fi
               printf '%s\n' "$CTRL_OUT" >> "$D/Packages.new"
               if [ -n "$PRESENT_DEB" ]; then printf '%s\n' "$PRESENT_DEB" >> "$D/Packages.new"; fi
