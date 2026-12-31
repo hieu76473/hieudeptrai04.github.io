@@ -77,8 +77,8 @@ Replaces: com.changeinfoios.v3, com.changeinfoios.v3.user, com.changeinfoios.twe
 Conflicts: com.changeinfoios.v3, com.changeinfoios.v3.user, com.changeinfoios.tweak, com.changeinfoios.bundle
 Provides: com.changeinfoios.tweak
 Icon: https://zalosuper.net/v3/dophin-icon.png
-SileoDepiction: https://zalosuper.net/v3/dophin-depiction.json
-Depiction: https://zalosuper.net/v3/dophin-depiction.html
+SileoDepiction: https://zalosuper.net/v3/depiction.json
+Depiction: https://zalosuper.net/v3/depiction.html
 Tag: purpose::extension, compatible::dopamine
 Filename: pool/main/DophinFake_1-0.8-vip_iphoneos-arm64.deb
 Size: 682696
